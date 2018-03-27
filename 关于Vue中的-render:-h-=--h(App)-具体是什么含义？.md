@@ -1,6 +1,7 @@
 大概的翻译下：
 render: h => h(App) 是下面内容的缩写：
 
+
 render: function (createElement) {
     return createElement(App);
 }
